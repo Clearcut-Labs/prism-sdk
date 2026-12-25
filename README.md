@@ -1,5 +1,10 @@
 # Prism SDK
 
+<p align="center">
+  <img src="docs/branding/hero-dark.svg#gh-dark-mode-only" alt="Prism SDK — Construct endpoint URLs consistently." width="100%">
+  <img src="docs/branding/hero-light.svg#gh-light-mode-only" alt="Prism SDK — Construct endpoint URLs consistently." width="100%">
+</p>
+
 **TypeScript endpoint-construction helper for Prism AI services.**
 
 Maintained by [Prism AI Labs](https://github.com/prismai-labs). Currently at `v0.1.0` as an early-stage URL helper rather than a full HTTP client or published registry package.
@@ -7,6 +12,8 @@ Maintained by [Prism AI Labs](https://github.com/prismai-labs). Currently at `v0
 [Prism AI Labs](https://github.com/prismai-labs) · [Prism AI Docs](https://github.com/prismai-labs/prism-docs) · [Main Prism AI Repo](https://github.com/prismai-labs/Prism-Ai)
 
 ---
+
+[Capabilities](#current-capabilities) · [Quick start](#quick-start) · [Example](#usage-example) · [Artwork](docs/branding/README.md)
 
 ## Current Capabilities
 
@@ -54,3 +61,4 @@ console.log(client.getEndpoint("/v1/health"));
 ## License
 
 Released under the [MIT License](LICENSE).
+
