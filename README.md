@@ -1,5 +1,9 @@
 # Prism SDK
 
+## When to use it
+
+Use the helper when a TypeScript project needs consistent URL joining for Prism service paths. The current package formats URLs. It does not send HTTP requests or attach the optional key to requests. See [Usage Example](#usage-example) for the constructed URL and [Quick Start](#quick-start) for local build commands.
+
 **TypeScript endpoint-construction helper for Prism AI services.**
 
 Maintained by [Prism AI Labs](https://github.com/prismai-labs). Currently at `v0.1.0` as an early-stage URL helper rather than a full HTTP client or published registry package.
@@ -13,7 +17,7 @@ Maintained by [Prism AI Labs](https://github.com/prismai-labs). Currently at `v0
 - **`PrismClientOptions`**: Accepts a `baseUrl` string and an optional `apiKey`.
 - **`PrismClient`**: Normalizes trailing slashes on `baseUrl` and exposes `getEndpoint(path)` to join endpoint paths cleanly.
 
-> **Scope Note (`v0.1.0`):** `PrismClient` currently formats endpoint URLs only. It does not perform HTTP requests, attach auth headers, validate responses, or use `apiKey` at runtime.
+> **Scope Note (`v0.1.0`):** `PrismClient` currently formats endpoint URLs only. It does not perform HTTP requests, attach auth headers, validate responses, or attach `apiKey` to requests.
 
 ## Quick Start
 
