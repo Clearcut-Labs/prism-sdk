@@ -1,14 +1,31 @@
-# Prism SDK
+<h1 align="center">Prism SDK</h1>
 
-**A small TypeScript helper for joining Prism endpoint URLs.** The current `v0.1.0` implementation normalizes a base URL and joins a path. It does not make HTTP requests or validate responses.
+<p align="center">
+  <strong>Lightweight TypeScript helper for normalizing and joining Prism AI endpoint URLs.</strong><br>
+  Part of <a href="https://github.com/clearcut-labs">Clearcut Labs</a>
+</p>
 
-[Usage example](#usage-example) · [Quick start](#quick-start) · [Source](src/index.ts) · [Prism AI](https://github.com/prismai-labs/Prism-Ai) · [Prism Docs](https://github.com/prismai-labs/prism-docs)
+<p align="center">
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Version-v0.1.0-7c3aed?style=flat-square" alt="v0.1.0"></a>
+  <a href="src/index.ts"><img src="https://img.shields.io/badge/Language-TypeScript-0284c7?style=flat-square&logo=typescript" alt="TypeScript"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT License"></a>
+</p>
 
-## Usage example
+<p align="center">
+  <a href="#usage-example">Usage</a> •
+  <a href="#quick-start">Quickstart</a> •
+  <a href="#project-layout">Layout</a> •
+  <a href="https://github.com/clearcut-labs/Prism-Ai">Prism AI</a> •
+  <a href="https://github.com/clearcut-labs/prism-docs">Docs Hub</a>
+</p>
 
-After building locally, import from `dist/index.js`:
+---
 
-~~~ts
+## Usage Example
+
+The current `v0.1.0` implementation normalizes a base URL and joins a path. It does **not** make HTTP requests or validate responses.
+
+```ts
 import { PrismClient } from "./dist/index.js";
 
 const client = new PrismClient({
@@ -17,24 +34,31 @@ const client = new PrismClient({
 
 console.log(client.getEndpoint("/v1/health"));
 // https://api.example.com/v1/health
-~~~
+```
 
-The optional `apiKey` field is stored on the client object. The helper does not send requests or attach it to them.
+> The optional `apiKey` field is stored on the client object; this helper does not send requests or attach headers.
 
-## Quick start
+---
 
-Requires Node.js 22+ and npm.
+## Quick Start
 
-~~~bash
-git clone https://github.com/prismai-labs/prism-sdk.git
+Requires **Node.js 22+** and `npm`.
+
+```bash
+git clone https://github.com/clearcut-labs/prism-sdk.git
 cd prism-sdk
 npm install
 npm run lint
 npm test
 npm run build
-~~~
+```
 
-## Project layout
+---
+
+## Project Layout
+
+<details open>
+  <summary><strong>Repository Structure & Contributing</strong></summary>
 
 | Path | Purpose |
 | --- | --- |
@@ -43,8 +67,12 @@ npm run build
 | [package.json](package.json) | Package metadata and scripts |
 | [LICENSE](LICENSE) | MIT license |
 
-## Contributing
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and include a base URL, path, and expected result when proposing a behavior change.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and include a base URL, path and expected result when proposing a behavior change.
+</details>
 
-Released under the [MIT License](LICENSE).
+---
+
+<p align="center">
+  <sub>Maintained by <a href="https://github.com/clearcut-labs">Clearcut Labs</a> · Released under the <a href="LICENSE">MIT License</a></sub>
+</p>
